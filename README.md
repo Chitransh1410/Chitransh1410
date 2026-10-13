@@ -103,7 +103,7 @@ Data Analyst at **Modern Plastic Industry & Aswan International Engineering** (D
 
 ## 💬 Open to
 
-Data Analyst · BI Developer · Business Analyst roles — UAE and remote.
+Data Analyst · BI Developer · Business Analyst roles — India and remote.
 
 <p align="center">
   <a href="mailto:meenachitransh03@gmail.com"><b>meenachitransh03@gmail.com</b></a>
