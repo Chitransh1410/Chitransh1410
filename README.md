@@ -1,16 +1,16 @@
 <h1 align="center">Chitransh Meena</h1>
 
 <p align="center">
-  <b>Data Analyst</b> · Business Intelligence · Predictive Analytics<br>
+  <b>Data Analyst</b> · Business Intelligence · AI Automation · Forward-Deployed Builder<br>
   Dubai, UAE 🇦🇪
 </p>
 
 <p align="center">
-  I turn fragmented ERP data into dashboards that CEOs, CFOs and directors actually open every morning.
+  I sit with the people who run the business, find where the data is failing them, and ship the tool that fixes it — dashboards, AI agents and automations that leadership opens every morning.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/">
+  <a href="https://www.linkedin.com/in/chitransh141">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:meenachitransh03@gmail.com">
@@ -26,16 +26,35 @@
 
 ## 👋 About
 
-Data Analyst at **Modern Plastic Industry & Aswan International Engineering** (Dubai), working directly with the CEO, CFO and department heads.
+Data Analyst at a Dubai-based manufacturing group, working directly with the CEO, CFO and department heads. I work the way a forward-deployed engineer does: start from a business problem, build on the company's real systems, ship in small slices, and stay until people actually use it.
 
-- 📊 Built and maintain **6+ production BI dashboards** in Power BI and Zoho Analytics — Customer 360, Sales & Collections, Sales & Profitability, Forecasted Sales, Machine Contribution — used daily by 10+ senior stakeholders.
-- 🤖 Developed a **customer churn prediction model** (F1 ≈ 0.73) that gives leadership a balanced, high-confidence signal on at-risk customers.
-- 🏭 Led an **MES implementation end-to-end** — requirements gathering, process design, stakeholder alignment, UAT and live testing — and supported a Zing HRIS rollout. Combined reach: 150+ users.
-- 🔗 Integrated and validated reporting data across **two ERP systems** (Oracle EBS + in-house SQL Server) with the data engineering team.
-- 📈 Self-initiated a **Raw Material Dashboard** that consolidated scattered stock data and prevented stockouts during a UAE regional supply disruption.
+- 📊 Built and maintain **6+ production BI dashboards** in Power BI and Zoho Analytics — Customer 360, Sales & Collections, Profitability, Forecasted Sales, Machine Contribution — used daily by 10+ senior stakeholders.
+- 🤖 Built **AI agents and automations** on live ERP data: a CEO command center with approvals, an OEE briefing with an email follow-up agent, enquiry-to-ERP entry, and a read-only SQL MCP connector so Claude can query the ERP safely.
+- 🏭 Built a **production planning board** for 49 machines, a supplier price and shipment desk, and a raw-material stock-out watch that prevented stoppages during a regional supply disruption.
+- 🔮 Developed a **customer churn prediction model** (F1 ≈ 0.73) that gives leadership a high-confidence signal on at-risk customers.
+- 🔗 Led an **MES implementation end-to-end** and supported an HRIS rollout (150+ users); integrated reporting data across **two ERP systems** (Oracle EBS + SQL Server).
 - 🎓 PGDM in Data Analytics & Business Analytics · B.Com · currently deepening **Applied ML, RAG and agentic AI systems**.
 
-> Work in this profile uses public or synthetic datasets. Employer data stays with the employer.
+> Every project below runs on synthetic demo data. Company, customer, supplier and product names and all figures are generated — employer data stays with the employer.
+
+---
+
+## 📌 Featured Work — built in production, published with demo data
+
+| Project | Business problem it solves | Stack | Demo |
+|---|---|---|---|
+| [**Sales Desk**](https://github.com/Chitransh1410/sales-desk-crm) | Inquiry-to-cash CRM: every deal from enquiry to quote, order, invoice and cash, for salesmen, collectors and the CEO on one page. | `JavaScript` `BI data` `LLM` | [Live](https://chitransh1410.github.io/sales-desk-crm/) |
+| [**AI Command Center**](https://github.com/Chitransh1410/ai-command-center) | Scheduled AI agents watch sales, cash, margin, materials and customers; a CEO agent writes the daily brief and leadership approves each action. | `Claude` `Agents` `MCP` | [Live](https://chitransh1410.github.io/ai-command-center/) |
+| [**Production Planning Board**](https://github.com/Chitransh1410/production-planning-board) | A feasible month plan for 49 machines, built in the browser from four ERP extracts and shown as customer, machine and board views. | `JavaScript` `Scheduling` `ERP` | [Live](https://chitransh1410.github.io/production-planning-board/) |
+| [**OEE Monitor**](https://github.com/Chitransh1410/oee-monitor) | Machine OEE exports turned into a money-first daily briefing, with an email agent that follows up with each department head. | `JavaScript` `Gmail` `Agents` | [Live](https://chitransh1410.github.io/oee-monitor/) |
+| [**Supplier Price Intelligence**](https://github.com/Chitransh1410/supplier-price-intelligence) | 12-month price history per supplier, who to buy from next, RFQ drafts and shipment tracking on a map. | `JavaScript` `d3` `Procurement` | [Live](https://chitransh1410.github.io/supplier-price-intelligence/) |
+| [**Raw Material Stock-out Watch**](https://github.com/Chitransh1410/raw-material-stockout-watch) | One-page early warning: which materials run out before the next PO lands, late POs, and data problems to fix. | `SQL` `BI` `HTML` | [Live](https://chitransh1410.github.io/raw-material-stockout-watch/) |
+| [**Factory 360**](https://github.com/Chitransh1410/factory-360-3d) | The business as a clickable 3D factory: segments are machines, overdue customers are trucks, salespeople are workers. | `three.js` `JavaScript` | [Live](https://chitransh1410.github.io/factory-360-3d/) |
+| [**Enquiry → ERP Automation**](https://github.com/Chitransh1410/enquiry-to-erp-automation) | Rules engine and Claude skill that posts salesmen's Excel enquiries into the master register, handling duplicates and exceptions. | `Python` `openpyxl` `Claude Skills` | Code |
+| [**Read-only SQL MCP Connector**](https://github.com/Chitransh1410/readonly-sql-mcp-connector) | MCP server that lets Claude query an ERP database safely: SELECT-only, allow-listed tables, row caps and an audit log. | `Python` `MCP` `SQL Server` | Code |
+| [**Bulk WhatsApp Sender**](https://github.com/Chitransh1410/bulk-whatsapp-sender) | Personalised WhatsApp messages to an Excel/CSV contact list, sent from your own number one click at a time. | `JavaScript` `SheetJS` | [Live](https://chitransh1410.github.io/bulk-whatsapp-sender/) |
+
+**Also:** [Power BI Master Project](https://github.com/Chitransh1410/Power-BI-Master-project-) · [Portfolio site](https://github.com/Chitransh1410/portfolio)
 
 ---
 
@@ -49,7 +68,14 @@ Data Analyst at **Modern Plastic Industry & Aswan International Engineering** (D
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+
+**AI & Automation**
+
+![Claude](https://img.shields.io/badge/Claude-Agents%20%26%20Skills-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-111111?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![d3](https://img.shields.io/badge/d3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
 
 **BI & Reporting**
 
@@ -65,17 +91,6 @@ Data Analyst at **Modern Plastic Industry & Aswan International Engineering** (D
 ![Oracle EBS](https://img.shields.io/badge/Oracle%20EBS-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Agile](https://img.shields.io/badge/Agile%20%26%20Scrum-0052CC?style=flat-square&logo=jira&logoColor=white)
-
----
-
-## 📌 Featured Work
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**Customer Churn Prediction**](https://github.com/Chitransh1410/customer-churn-prediction) | End-to-end churn model — EDA, feature engineering, class-imbalance handling, F1-optimised threshold selection, and what the business should do with the output. | `Python` `scikit-learn` `Pandas` |
-| [**Executive Sales Dashboard (Power BI)**](https://github.com/Chitransh1410/powerbi-executive-sales-dashboard) | KPI-first executive dashboard rebuilt from a table-heavy layout — star-schema model, DAX measures, screenshots and the `.pbix`. | `Power BI` `DAX` `Power Query` |
-| [**SQL Analytics Case Studies**](https://github.com/Chitransh1410/sql-analytics-case-studies) | Business questions answered in SQL — window functions, CTEs, cohort retention, running totals, RFM segmentation. | `SQL` `PostgreSQL` |
-| [**Portfolio Site**](https://github.com/Chitransh1410/portfolio) | Personal portfolio — projects, dashboards and case studies in one place. | `HTML` `CSS` |
 
 ---
 
@@ -103,7 +118,7 @@ Data Analyst at **Modern Plastic Industry & Aswan International Engineering** (D
 
 ## 💬 Open to
 
-Data Analyst · BI Developer · Business Analyst roles — India and remote.
+Data Analyst · BI Developer · Business Analyst · Forward-Deployed / AI Solutions roles — India and remote.
 
 <p align="center">
   <a href="mailto:meenachitransh03@gmail.com"><b>meenachitransh03@gmail.com</b></a>
